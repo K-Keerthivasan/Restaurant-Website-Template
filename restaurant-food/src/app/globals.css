@@ -151,6 +151,8 @@
     background-image:
       radial-gradient(circle at top left, rgb(232 168 56 / 0.12), transparent 24%),
       radial-gradient(circle at bottom right, rgb(61 12 17 / 0.08), transparent 30%);
+    padding-top: var(--k2-demo-top-offset, 0);
+    padding-bottom: var(--k2-demo-bottom-offset, 0);
     transition: background-color 0.25s ease, color 0.25s ease;
   }
 
@@ -244,3 +246,5 @@
 .yarl__counter {
   color: var(--ivory) !important;
 }
+
+

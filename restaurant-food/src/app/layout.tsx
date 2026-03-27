@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Lato } from "next/font/google";
 import "react-datepicker/dist/react-datepicker.css";
 import "yet-another-react-lightbox/styles.css";
 import "./globals.css";
+import { DemoBanner } from "@/components/restaurant/demo-banner";
 import { ThemeProvider } from "@/components/restaurant/theme-provider";
 
 const headingFont = Cormorant_Garamond({
@@ -35,7 +36,10 @@ export default function RootLayout({
       className={`${headingFont.variable} ${bodyFont.variable} h-full scroll-smooth antialiased`}
     >
       <body className="min-h-full bg-background font-sans text-foreground">
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider>
+          <DemoBanner />
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   );

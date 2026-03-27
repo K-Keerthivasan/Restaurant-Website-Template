@@ -4,7 +4,7 @@ import { ThemeToggle } from "@/components/restaurant/theme-toggle";
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 border-b border-border/50 bg-background/80 backdrop-blur-xl">
+    <header className="sticky top-[var(--k2-demo-top-offset,0px)] z-40 border-b border-border/50 bg-background/80 backdrop-blur-xl">
       <div className="page-shell flex min-h-20 items-center justify-between gap-6">
         <Link href="/" className="flex flex-col">
           <span className="font-heading text-3xl font-semibold tracking-wide">
@@ -30,3 +30,4 @@ export function SiteHeader() {
     </header>
   );
 }
+
